@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viona | Data Scientist Portfolio</title>
+    <meta name="description" content="Portfolio of Viona, a Data Scientist specialized in Machine Learning and Classification models.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="blob" style="top: 10%; left: 10%;"></div>
+    <div class="blob" style="bottom: 10%; right: 10%; animation-delay: -5s;"></div>
+
+    <nav>
+        <div class="logo">VIONA.DS</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>VIONA</h1>
+        <p>Data Scientist transforming raw data into intelligent insights through Machine Learning and advanced analytics.</p>
+        <button class="cta-button" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">View My Work</button>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p style="max-width: 800px; color: var(--text-secondary);">
+            I am a passionate Data Scientist with a focus on building robust classification models and extracting meaningful patterns from complex datasets. My expertise lies in Python, Machine Learning, and exploratory data analysis.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Tuna & Tongkol Classification</h3>
+                    <p>An end-to-end Machine Learning project to classify types of fish (Tuna vs Tongkol) based on morphological features and numerical data.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-Learn</span>
+                        <span class="tag">Data Classification</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Animal Species Classifier</h3>
+                    <p>Development of a classification model to categorize various animal species using deep learning techniques and custom datasets.</p>
+                    <div class="tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">EDA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Numerical Data Analysis</h3>
+                    <p>Exploring complex numerical datasets to identify correlations and build predictive models for various industrial applications.</p>
+                    <div class="tags">
+                        <span class="tag">Statistics</span>
+                        <span class="tag">Matplotlib</span>
+                        <span class="tag">Seaborn</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="skills-container">
+            <div class="skill-badge">Python</div>
+            <div class="skill-badge">Machine Learning</div>
+            <div class="skill-badge">Data Visualization</div>
+            <div class="skill-badge">SQL</div>
+            <div class="skill-badge">Pandas & NumPy</div>
+            <div class="skill-badge">Scikit-Learn</div>
+            <div class="skill-badge">Deep Learning</div>
+            <div class="skill-badge">Statistical Analysis</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem;">Interested in collaborating or have a question? Feel free to reach out!</p>
+        <a href="mailto:viona@example.com" class="cta-button" style="text-decoration: none; display: inline-block;">Email Me</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Viona. Built with precision and data-driven design.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
